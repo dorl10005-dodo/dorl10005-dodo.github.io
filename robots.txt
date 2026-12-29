@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dorl10005-dodo.github.io/sitemap.xml
