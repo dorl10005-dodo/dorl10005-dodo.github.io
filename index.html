@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>수원 눈썹문신·반영구 | 북수원 정자동 한올부티크</title>
+<title>수원 눈썹문신·반영구·슈가링 왁싱 | 북수원 정자동 한올부티크</title>
 <link rel="canonical" href="https://dorl10005-dodo.github.io/">
-<meta name="description" content="수원 장안구 정자동(북수원) 한올부티크. 2002년부터 눈썹문신·반영구를 해 온 원장이 상담부터 시술, 리터치까지 1:1로 직접 합니다. 자연눈썹, 남자눈썹, 옛날 눈썹문신 커버. 단지 내 무료주차, 100% 예약제.">
-<meta property="og:title" content="수원 눈썹문신·반영구 | 북수원 정자동 한올부티크">
+<meta name="description" content="수원 장안구 정자동(북수원) 한올부티크. 2002년부터 눈썹문신·반영구를 해 온 원장이 상담부터 시술, 리터치까지 1:1로 직접 합니다. 자연눈썹, 남자눈썹, 옛날 눈썹문신 커버. 슈가링 왁싱(여자·남자 브라질리언, 임산부 왁싱, 눈썹왁싱)도 원장이 1:1로 합니다. 단지 내 무료주차, 100% 예약제.">
+<meta property="og:title" content="수원 눈썹문신·반영구·슈가링 왁싱 | 북수원 정자동 한올부티크">
 <meta property="og:description" content="수원 정자동 원장 1인 샵. 상담부터 시술, 리터치까지 원장이 직접 합니다. 아침편한눈썹 9만 원(VAT 별도).">
 <style>
   :root{--brown:#6e4f3c;--deep:#3d2a1f;--cream:#fbf8f1;--beige:#f1e6da;--pink:#f6dcd6;--line:#e6d9cb;--accent:#b5562f}
@@ -130,15 +130,76 @@
   .sticky{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,248,241,.96);border-top:1px solid var(--line)}
   .sticky .in{display:flex;gap:8px;max-width:456px;width:100%}
   .sticky a{flex:1;margin:0;padding:14px 6px;font-size:15px}
+  /* CHOOSER */
+  .choose{background:linear-gradient(160deg,#fbefe9,#eef5ef);padding:22px 16px 18px;text-align:center}
+  .ctitle{font-size:26px;font-weight:800;margin-top:10px;color:var(--deep)}
+  .csub{font-size:15px;color:#8a7565;margin-bottom:14px}
+  .cards2{display:flex;gap:10px}
+  .pick{flex:1;display:block;text-decoration:none;color:var(--deep);background:#fff;border:2px solid var(--line);border-radius:16px;padding:16px 10px;box-shadow:0 4px 12px rgba(110,79,60,.08)}
+  .pick b{display:block;font-size:19px}
+  .pick span{display:block;font-size:12px;color:#8a7565;margin:4px 0 8px}
+  .pick em{display:inline-block;font-style:normal;font-size:13px;font-weight:700;color:#fff;padding:5px 10px;border-radius:14px}
+  .pbrow em{background:var(--accent)}
+  .pwax em{background:#3f7a55}
+  .pbrow.on{border-color:var(--accent);background:#fff8f3}
+  .pwax.on{border-color:#3f7a55;background:#f3f8f3}
+  .whero{background:linear-gradient(160deg,#e3efe5,#d5e8da)}
+  .whero .evtp{color:#2f6a45!important}
+  .whero .hero-evt{background:#3f7a55;box-shadow:0 3px 10px rgba(63,122,85,.3)}
+  #view-wax .cta{border-color:#3f7a55}
+  /* QUICK MENU */
+  .qnav{display:flex;gap:8px;margin:18px 16px 0}
+  .qnav a{flex:1;text-align:center;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 6px;font-size:14px;font-weight:700;color:var(--deep);text-decoration:none}
+  .qnav a small{display:block;font-size:11px;font-weight:500;color:#8a7565}
+  .qnav a.wx{border-color:#8fb39a;background:#f3f8f3}
+  /* WAX */
+  .wax{background:#f3f8f3}
+  .wax .eyebrow{color:#3f7a55}
+  .wax .item .row strong{color:#3f7a55}
+  .wax .item .tag{background:#dcebdf;color:#2f5e40}
+  .wax .item.hl{background:#e6f1e8}
+  .wax .type{border-color:#d3e3d6}
+  .wcred{background:#fff;border:1px solid #d3e3d6;border-radius:12px;padding:12px 14px;margin-top:16px;font-size:13px;color:#4d6b55}
+  .wcred b{display:block;font-size:14px;color:var(--deep);margin-bottom:4px}
+  .wcred span{display:block}
+  .wcred span:before{content:'✓ ';color:#3f7a55;font-weight:700}
+  .wvid{margin-top:16px}
+  .wvid video{display:block;width:62%;margin:0 auto;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#000}
+  .wvid figcaption,.wgal figcaption{font-size:13px;color:#4d6b55;margin-top:6px;text-align:center}
+  .wgal img{aspect-ratio:1/1;object-fit:contain;background:#fff;border:1px solid #d3e3d6}
+  .wbr{margin-top:10px;background:#fff;border-color:#d3e3d6}
+  .wbr summary:before,.wparts summary:before{content:'+ ';color:#3f7a55}
+  .wbr img{display:block;width:100%;margin-top:10px;border-radius:10px}
+  .wax .item.best{background:#fff6e0;border:2px solid #d9a441}
+  .wax .item.best .tag{background:#d9a441;color:#fff}
+  .wax .item .row+.row{margin-top:2px}
+  .wparts{margin-top:10px;background:#fff;border-color:#d3e3d6}
+  .wparts table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+  .wparts th,.wparts td{padding:7px 4px;border-bottom:1px solid #e3ece5;text-align:right}
+  .wparts th:first-child,.wparts td:first-child{text-align:left}
+  .wparts th{font-size:12px;color:#5d7f66}
+  .btn.nbook{background:#03c75a;color:#fff}
   .todo{background:#fff0f0;border:1px dashed #e08b8b;color:#b04040;font-size:12px;border-radius:8px;padding:6px 10px;margin-top:10px}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BeautySalon","name":"한올부티크","description":"수원 정자동(북수원) 눈썹문신·반영구, 슈가링 왁싱 1인 샵","url":"https://dorl10005-dodo.github.io/","telephone":"0507-1426-1363","image":"https://dorl10005-dodo.github.io/wonjang.jpg","address":{"@type":"PostalAddress","streetAddress":"만석로159번길 71 그린맨션상가 1층","addressLocality":"수원시 장안구","addressRegion":"경기도","addressCountry":"KR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"17:00"}]}
+{"@context":"https://schema.org","@type":"BeautySalon","name":"한올부티크","description":"수원 정자동(북수원) 눈썹문신·반영구, 슈가링 왁싱(브라질리언·임산부 왁싱) 1인 샵","url":"https://dorl10005-dodo.github.io/","telephone":"0507-1426-1363","image":"https://dorl10005-dodo.github.io/wonjang.jpg","address":{"@type":"PostalAddress","streetAddress":"만석로159번길 71 그린맨션상가 1층","addressLocality":"수원시 장안구","addressRegion":"경기도","addressCountry":"KR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"10:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"17:00"}]}
 </script></head>
 <body>
 <div class="wrap">
 
-  <!-- 1. 첫 화면 -->
+  <!-- 0. 첫 화면: 시술 고르기 -->
+  <div class="choose">
+    <span class="badge">수원 정자동 · 원장 1인 샵 · 100% 예약제</span>
+    <p class="ctitle">한올부티크</p>
+    <p class="csub">어떤 시술이 궁금하세요?</p>
+    <div class="cards2">
+      <a href="#brow" class="pick pbrow" data-view="brow"><b>눈썹 반영구</b><span>원장이 직접 그리는 자연눈썹</span><em>처음이라면 9만 원</em></a>
+      <a href="#wax" class="pick pwax" data-view="wax"><b>슈가링 왁싱</b><span>브라질리언 · 임산부 · 부위</span><em>첫 방문 5만 원부터</em></a>
+    </div>
+  </div>
+
+  <div class="view" id="view-brow">
+<!-- 1. 첫 화면 -->
   <div class="hero">
     <img src="wonjang.jpg" alt="한올부티크 김원장">
     <span class="badge">수원 정자동 · 100% 예약제</span>
@@ -177,39 +238,6 @@
     </div>
   </section>
 
-  <!-- 4. 원장 소개 -->
-  <section class="profile">
-    <p class="eyebrow">DIRECTOR</p>
-    <h2>제 손으로 그리고,<br>제 손으로 마무리합니다</h2>
-    <div class="pcard">
-      <img src="wonjang.jpg" alt="김원장">
-      <div><h4>한올부티크 김원장</h4><p>2002년부터 반영구·속눈썹·왁싱<br>미용종합면허 (피부·메이크업·네일·두피)</p></div>
-    </div>
-    <ul class="career">
-      <li>2011 IBEA 국제미용대회 세미퍼머넌트 그랑프리</li>
-      <li>2016 KSM연구학회 반영구 기술위원장</li>
-      <li>2018 K뷰티전문가연합회 반영구·피부파트 심사장</li>
-      <li>제주국제대학(특성화) 아트메이크업 지도교수</li>
-      <li>대한문신사협회 정회원 · 현) K뷰티전문가연합회 지부장</li>
-    </ul>
-    <blockquote>"눈썹은 그리는 게 아니라 얼굴의 균형을 찾는 일이에요. 그래서 시술 전에 꼭 먼저 그려 보여드리고, 마음에 드실 때만 시작합니다."</blockquote>
-  </section>
-
-  <!-- 4-1. 공간 -->
-  <section>
-    <p class="eyebrow">SPACE</p>
-    <h2>조용한 1인 공간에서<br>편하게 받으세요</h2>
-    <p class="sub">100% 예약제 · 원장과 1:1로 진행해요</p>
-    <div class="gal">
-      <figure><img src="img/shop_room.jpg" alt="상담 공간" loading="lazy"><figcaption>상담 공간</figcaption></figure>
-      <figure><img src="img/shop_bed.jpg" alt="시술실" loading="lazy"><figcaption>시술실</figcaption></figure>
-      <figure><img src="img/shop_long.jpg" alt="샵 내부" loading="lazy"><figcaption>샵 내부</figcaption></figure>
-      <figure><img src="img/shop_sink.jpg" alt="세면대" loading="lazy"><figcaption>세면대</figcaption></figure>
-      <figure><img src="img/shop_pig.jpg" alt="색소 진열" loading="lazy"><figcaption>색소 진열</figcaption></figure>
-    </div>
-    <p class="swipe">← 옆으로 넘겨 보세요 →</p>
-  </section>
-
   <!-- 5. 전후 사진 -->
   <section>
     <p class="eyebrow">RESULT</p>
@@ -224,19 +252,6 @@
     </div>
     <p class="bacap">위쪽이 시술 전, 아래쪽이 시술 후예요</p>
 </section>
-
-  <!-- 6. 리뷰 -->
-  <section style="background:#fff">
-    <p class="eyebrow">REVIEW</p>
-    <h2>다녀가신 분들 별점</h2>
-    <div class="scores">
-      <div class="score"><b>4.83</b><small>네이버 플레이스<br>39명 참여</small></div>
-      <div class="score"><b>5.0</b><small>당근 비즈프로필<br>후기 27개</small></div>
-    </div>
-    <div class="rv"><em>네이버 플레이스 · 눈썹 리뷰</em>(실제 리뷰 원문을 고치지 않고 넣을 자리)</div>
-    <div class="rv"><em>당근 · 눈썹 후기</em>(실제 후기 원문을 고치지 않고 넣을 자리)</div>
-    <p class="src">별점은 2026년 12월 24일 기준이에요.</p>
-  </section>
 
   <!-- 7. 진행 순서 -->
   <section>
@@ -264,7 +279,7 @@
   </section>
 
   <!-- 9. 가격 -->
-  <section>
+  <section id="brow-price">
     <p class="eyebrow">PRICE</p>
     <h2>눈썹 가격 안내</h2>
     <div class="menu">
@@ -277,8 +292,7 @@
     </div>
   </section>
 
-  <!-- 10. FAQ -->
-  <section style="background:#fff">
+    <section style="background:#fff">
     <p class="eyebrow">FAQ</p>
     <h2>많이 물어보세요</h2>
     <details><summary>아침편한눈썹 9만 원에 무엇이 들어 있나요?</summary><p>상담, 디자인, 시술 1회가 들어 있어요. 리터치 없이 한 번으로 끝나는 상품이에요. VAT는 별도예요.</p></details>
@@ -286,8 +300,163 @@
     <details><summary>20만 원에 무엇이 들어 있나요?</summary><p>상담과 디자인, 첫 시술, 한 달 뒤 리터치까지 2번이 들어 있어요. VAT는 별도예요.</p></details>
     <details><summary>얼마나 유지되나요?</summary><p>피부 타입과 관리에 따라 달라요. 상담 때 피부를 보고 말씀드릴게요.</p></details>
     <details><summary>예전에 한 문신이 남아 있어도 되나요?</summary><p>네, 남은 색과 모양을 먼저 보고 덮을 수 있는지 말씀드려요. 진하게 남은 경우에는 피부과 진료를 먼저 안내드려요.</p></details>
-    <details><summary>예약은 어떻게 하나요?</summary><p>100% 예약제예요. 카카오톡이나 전화로 편한 날짜를 남겨 주시면 확인해서 연락드려요.</p></details>
     <details><summary>나눠서 낼 수 있나요?</summary><p>자연눈썹은 첫 시술 날 10만 원, 리터치 날 10만 원으로 나눠 내셔도 돼요.</p></details>
+    <details><summary>예약은 어떻게 하나요?</summary><p>100% 예약제예요. 카카오톡이나 전화로 편한 날짜를 남겨 주시면 확인해서 연락드려요.</p></details>
+  </section>
+
+  </div>
+
+  <div class="view" id="view-wax" hidden>
+  <!-- W1. 왁싱 첫 화면 -->
+  <div class="hero whero">
+    <img src="wonjang.jpg" alt="한올부티크 김원장">
+    <span class="badge">수원 정자동 · 100% 예약제</span>
+    <h1>원장이 1:1로<br>직접 하는<br>슈가링 왁싱</h1>
+    <div class="chips">
+      <span class="chip">브라질리언 남·여</span>
+      <span class="chip">임산부 왁싱</span>
+      <span class="chip">조용한 1인실</span>
+    </div>
+    <div class="price"><a href="https://booking.naver.com/booking/13/bizes/421680"><small>브라질리언 첫 방문</small><b class="evtp">50,000원~</b><small>여 50,000원 · 남 60,000원 · VAT 별도</small></a>
+      <a class="hero-evt" href="https://booking.naver.com/booking/13/bizes/421680">네이버 예약으로 날짜 잡기 →</a></div>
+  </div>
+
+  <!-- W2. 왁싱 상담 버튼 -->
+  <div class="cta">
+    <h3>예약은 30초면 돼요</h3>
+    <p>원하는 날짜를 고르거나 "왁싱 예약"이라고만 남겨 주세요</p>
+    <a class="btn nbook" href="https://booking.naver.com/booking/13/bizes/421680">네이버 예약으로 날짜 잡기</a>
+    <a class="btn kakao" href="https://pf.kakao.com/_xlKDnX/chat">카카오톡으로 문의하기</a>
+    <a class="btn tel" href="tel:0507-1426-1363">전화 0507-1426-1363</a>
+  </div>
+
+<!-- 9-2. 슈가링 왁싱 -->
+  <section class="wax" id="wax">
+    <p class="eyebrow">SUGARING WAX</p>
+    <h2>왁싱도 원장이<br>처음부터 끝까지 해요</h2>
+    <p class="sub">조용한 1인실에서 슈가링으로 진행해요</p>
+
+    <div class="wcred">
+      <b>원장 왁싱 이력</b>
+      <span>IBQC 국제뷰티교육 왁싱 교육강사</span>
+      <span>2019 IBQC 국제뷰티교육자격인증원 왁싱 국제강사</span>
+      <span>슈가왁싱 브랜드 피부국가자격증 실기강사</span>
+    </div>
+
+    <figure class="wvid">
+      <video src="img/sugaring.mp4" poster="img/sugaring_poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+      <figcaption>실제 슈가링 진행 모습 (다리)</figcaption>
+    </figure>
+
+    <h2 style="font-size:20px;margin-top:30px">실제 손님 전후 사진</h2>
+    <p class="sub">왼쪽(위)이 전, 오른쪽(아래)이 후예요</p>
+    <div class="gal wgal">
+      <figure><img src="img/wax_armpit.jpg" alt="겨드랑이 슈가링 왁싱 전후" loading="lazy"><figcaption>겨드랑이 (여)</figcaption></figure>
+      <figure><img src="img/wax_nape.jpg" alt="뒷목 헤어라인 왁싱 전후" loading="lazy"><figcaption>뒷목 헤어라인</figcaption></figure>
+      <figure><img src="img/wax_leg.jpg" alt="다리 왁싱 전후" loading="lazy"><figcaption>다리</figcaption></figure>
+      <figure><img src="img/wax_brow.jpg" alt="눈썹왁싱 전후" loading="lazy"><figcaption>눈썹왁싱 디자인</figcaption></figure>
+      <figure><img src="img/wax_lip_m.jpg" alt="남자 인중 왁싱 전후" loading="lazy"><figcaption>인중·턱 (남)</figcaption></figure>
+      <figure><img src="img/wax_chest_m.jpg" alt="남자 가슴 왁싱 전후" loading="lazy"><figcaption>가슴 (남)</figcaption></figure>
+    </div>
+    <p class="swipe">옆으로 넘겨 보세요 →</p>
+    <details class="wbr"><summary>브라질리언 전후 사진 보기 (민감한 부위라 접어 두었어요)</summary><img src="img/wax_brazilian.jpg" alt="브라질리언 왁싱 전후" loading="lazy"></details>
+
+    <div class="types">
+      <div class="type"><b>여자 브라질리언</b>처음이신 분도 차근차근 설명드리고 시작해요</div>
+      <div class="type"><b>남자 브라질리언</b>남자 손님도 원장이 1:1로 진행해요</div>
+      <div class="type"><b>임산부 왁싱</b>출산 전 준비로 많이 찾으세요 · 주수를 먼저 여쭤봐요</div>
+      <div class="type"><b>얼굴·바디 부위 왁싱</b>눈썹, 인중, 헤어라인, 겨드랑이, 팔, 다리 등</div>
+    </div>
+
+    <h2 style="font-size:20px;margin-top:30px">브라질리언 가격 안내</h2>
+    <div class="menu">
+      <div class="item hl"><span class="tag">첫 방문 할인</span><div class="row"><b>브라질리언 (여)</b><strong><s style="font-size:13px;color:#9b8473;font-weight:500;margin-right:4px">70,000원</s>50,000원</strong></div></div>
+      <div class="item hl"><span class="tag">첫 방문 할인</span><div class="row"><b>브라질리언 (남)</b><strong><s style="font-size:13px;color:#9b8473;font-weight:500;margin-right:4px">90,000원</s>60,000원</strong></div></div>
+      <div class="item best"><span class="tag">첫 방문에 바로 결제하면 · 가장 이득</span><div class="row"><b>첫 방문 3회권 (여)</b><strong>150,000원</strong></div><div class="row"><b>첫 방문 3회권 (남)</b><strong>180,000원</strong></div><p>1회에 여 5만 원 · 남 6만 원 꼴 · 유효기간 6개월</p></div>
+      <div class="item"><span class="tag">꾸준히 하실 분</span><div class="row"><b>브라질리언 3회권 (여)</b><strong>165,000원</strong></div><div class="row"><b>브라질리언 3회권 (남)</b><strong>195,000원</strong></div><p>유효기간 6개월 · 3회차 때 미리 다시 결제하시면 여 150,000원 · 남 180,000원 (유효기간 7개월)</p></div>
+      <div class="item"><span class="tag">특스케어(PDT) 포함</span><div class="row"><b>임산부 브라질리언</b><strong><s style="font-size:13px;color:#9b8473;font-weight:500;margin-right:4px">90,000원</s>70,000원</strong></div><p>브라질리언 70,000원에 특스케어 20,000원을 무료로 더해 드려요</p></div>
+      <div class="item"><div class="row"><b>퍼스널 눈썹왁싱 디자인</b><strong>30,000원</strong></div></div>
+      <p class="vat">이벤트가는 현금 결제 기준 · VAT 별도</p>
+    </div>
+
+    <details class="wparts"><summary>얼굴·바디 부위별 가격 보기</summary>
+      <table>
+        <tr><th>부위</th><th>여성</th><th>남성</th></tr>
+        <tr><td>인중</td><td>20,000</td><td>20,000</td></tr>
+        <tr><td>헤어라인(앞)</td><td>40,000</td><td>50,000</td></tr>
+        <tr><td>헤어라인(뒤)</td><td>30,000</td><td>40,000</td></tr>
+        <tr><td>턱수염</td><td>30,000</td><td>60,000</td></tr>
+        <tr><td>풀페이스</td><td>100,000</td><td>150,000</td></tr>
+        <tr><td>겨드랑이</td><td>20,000</td><td>30,000</td></tr>
+        <tr><td>팔 전체</td><td>50,000</td><td>70,000</td></tr>
+        <tr><td>다리 전체</td><td>80,000</td><td>110,000</td></tr>
+        <tr><td>다리 하프</td><td>40,000</td><td>60,000</td></tr>
+        <tr><td>가슴</td><td>20,000</td><td>30,000</td></tr>
+        <tr><td>등 (기기케어 포함)</td><td>60,000</td><td>70,000</td></tr>
+      </table>
+      <p>VAT 별도 금액이에요. 다른 부위는 카톡으로 물어봐 주세요.</p>
+    </details>
+
+    <a class="btn nbook" href="https://booking.naver.com/booking/13/bizes/421680">네이버 예약으로 날짜 잡기</a>
+    <a class="btn kakao" href="https://pf.kakao.com/_xlKDnX/chat">카톡으로 "왁싱 예약" 남기기</a>
+  </section>
+
+    <section style="background:#fff">
+    <p class="eyebrow">FAQ</p>
+    <h2>많이 물어보세요</h2>
+    <details><summary>임산부도 왁싱 받을 수 있나요?</summary><p>네, 출산 전에 많이 받으세요. 예약하실 때 임신 주수를 알려 주시면 몸 상태를 먼저 여쭤보고 진행 여부를 말씀드려요.</p></details>
+    <details><summary>남자도 브라질리언 받을 수 있나요?</summary><p>네, 남자 손님도 원장이 1인실에서 1:1로 진행해요. 첫 방문은 60,000원이에요.</p></details>
+    <details><summary>왁싱 3회권은 어떻게 쓰나요?</summary><p>브라질리언 3회권은 여자 165,000원, 남자 195,000원이고 6개월 안에 쓰시면 돼요. 첫 방문 때 바로 3회권으로 결제하시면 여자 150,000원, 남자 180,000원이에요. VAT는 별도예요.</p></details>
+    <details><summary>예약은 어떻게 하나요?</summary><p>100% 예약제예요. 카카오톡이나 전화로 편한 날짜를 남겨 주시면 확인해서 연락드려요.</p></details>
+  </section>
+
+  </div>
+
+<!-- 4. 원장 소개 -->
+  <section class="profile">
+    <p class="eyebrow">DIRECTOR</p>
+    <h2>제 손으로 그리고,<br>제 손으로 마무리합니다</h2>
+    <div class="pcard">
+      <img src="wonjang.jpg" alt="김원장">
+      <div><h4>한올부티크 김원장</h4><p>2002년부터 반영구·속눈썹·왁싱<br>미용종합면허 (피부·메이크업·네일·두피)</p></div>
+    </div>
+    <ul class="career">
+      <li>2011 IBEA 국제미용대회 세미퍼머넌트 그랑프리</li>
+      <li>2016 KSM연구학회 반영구 기술위원장</li>
+      <li>2018 K뷰티전문가연합회 반영구·피부파트 심사장</li>
+      <li>제주국제대학(특성화) 아트메이크업 지도교수</li>
+      <li>대한문신사협회 정회원 · 현) K뷰티전문가연합회 지부장</li>
+      <li>2019 IBQC 국제뷰티교육자격인증원 왁싱 국제강사</li>
+    </ul>
+    <blockquote>"눈썹은 그리는 게 아니라 얼굴의 균형을 찾는 일이에요. 그래서 시술 전에 꼭 먼저 그려 보여드리고, 마음에 드실 때만 시작합니다."</blockquote>
+  </section>
+
+  <!-- 4-1. 공간 -->
+  <section>
+    <p class="eyebrow">SPACE</p>
+    <h2>조용한 1인 공간에서<br>편하게 받으세요</h2>
+    <p class="sub">100% 예약제 · 원장과 1:1로 진행해요</p>
+    <div class="gal">
+      <figure><img src="img/shop_room.jpg" alt="상담 공간" loading="lazy"><figcaption>상담 공간</figcaption></figure>
+      <figure><img src="img/shop_bed.jpg" alt="시술실" loading="lazy"><figcaption>시술실</figcaption></figure>
+      <figure><img src="img/shop_long.jpg" alt="샵 내부" loading="lazy"><figcaption>샵 내부</figcaption></figure>
+      <figure><img src="img/shop_sink.jpg" alt="세면대" loading="lazy"><figcaption>세면대</figcaption></figure>
+      <figure><img src="img/shop_pig.jpg" alt="색소 진열" loading="lazy"><figcaption>색소 진열</figcaption></figure>
+    </div>
+    <p class="swipe">← 옆으로 넘겨 보세요 →</p>
+  </section>
+
+  <!-- 6. 리뷰 -->
+  <section style="background:#fff">
+    <p class="eyebrow">REVIEW</p>
+    <h2>다녀가신 분들 별점</h2>
+    <div class="scores">
+      <div class="score"><b>4.83</b><small>네이버 플레이스<br>39명 참여</small></div>
+      <div class="score"><b>5.0</b><small>당근 비즈프로필<br>후기 27개</small></div>
+    </div>
+    <div class="rv"><em>네이버 플레이스 · 눈썹 리뷰</em>(실제 리뷰 원문을 고치지 않고 넣을 자리)</div>
+    <div class="rv"><em>당근 · 눈썹 후기</em>(실제 후기 원문을 고치지 않고 넣을 자리)</div>
+    <p class="src">별점은 2026년 12월 24일 기준이에요.</p>
   </section>
 
   <!-- 11. 오시는 길 -->
@@ -309,7 +478,8 @@
 
 <!-- 화면 아래 고정 버튼 -->
 <div class="sticky"><div class="in">
-  <a class="btn kakao" id="stickyKakao" href="https://pf.kakao.com/_xlKDnX/chat">9만 원 예약</a>
+  <a class="btn kakao vb" id="stickyKakao" href="https://pf.kakao.com/_xlKDnX/chat">9만 원 예약</a>
+  <a class="btn nbook vw" href="https://booking.naver.com/booking/13/bizes/421680" hidden>네이버 예약</a>
   <a class="btn tel" href="tel:0507-1426-1363">전화하기</a>
 </div></div>
 <script>
@@ -324,6 +494,24 @@
     }
     var days = Math.ceil((end - now) / 86400000) - 1;
     var dd = document.getElementById('dday'); if (dd) dd.textContent = days <= 0 ? '오늘 마감' : '마감 D-' + days;
+  })();
+</script>
+<script>
+  // 첫 화면 고르기: #wax 로 들어오면 왁싱, 아니면 눈썹
+  (function(){
+    var vb = document.getElementById('view-brow'), vw = document.getElementById('view-wax');
+    function show(v, scroll){
+      var w = (v === 'wax');
+      vb.hidden = w; vw.hidden = !w;
+      document.querySelectorAll('.pick').forEach(function(p){ p.classList.toggle('on', p.dataset.view === (w ? 'wax' : 'brow')); });
+      document.querySelectorAll('.sticky .vb').forEach(function(e){ e.hidden = w; });
+      document.querySelectorAll('.sticky .vw').forEach(function(e){ e.hidden = !w; });
+      if (history.replaceState) history.replaceState(null, '', w ? '#wax' : '#brow');
+      if (scroll) (w ? vw : vb).scrollIntoView({behavior:'smooth'});
+    }
+    document.querySelectorAll('.pick').forEach(function(p){ p.addEventListener('click', function(e){ e.preventDefault(); show(p.dataset.view, true); }); });
+    var h = location.hash;
+    show(/wax/.test(h) ? 'wax' : 'brow', /wax|brow/.test(h));
   })();
 </script>
 </body>
